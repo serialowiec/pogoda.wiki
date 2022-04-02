@@ -41,4 +41,3 @@ Istnieje wiele różnych typów radarów, a każdy z nich ma swoje unikalne zast
 
 Radary są niezbędnym narzędziem dla każdego kierowcy, a szczególnie ważne są dla tych, którzy jeżdżą nocą lub w złych warunkach pogodowych. Jeśli szukasz niezawodnego modelu, który Cię nie zawiedzie, K40 jest doskonałym wyborem.
 
-Przetłumaczono z www.DeepL.com/Translator (wersja darmowa)
